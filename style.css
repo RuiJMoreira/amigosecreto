@@ -1,0 +1,18 @@
+:root{--ink:#1d2b24;--paper:#eef2ec;--pine:#1f4d3a;--ribbon:#b3202f;--line:#c9d3c8}
+@media(prefers-color-scheme:dark){:root{--ink:#e6ede7;--paper:#14201a;--pine:#7fc4a0;--line:#2f4237}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:30rem;margin:0 auto;padding:2.5rem 1.2rem 4rem;border-top:.6rem solid var(--ribbon)}
+h1{font:600 1.9rem/1.2 Georgia,'Iowan Old Style',serif;color:var(--pine);margin:0 0 1.2rem}
+input,select,button{display:block;width:100%;padding:.8rem;margin:.5rem 0;font:inherit;border-radius:6px}
+input,select{border:1px solid var(--line);background:transparent;color:inherit}
+button{border:0;background:var(--ribbon);color:#fff;font-weight:600;cursor:pointer}
+button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--pine);outline-offset:2px}
+code{display:block;padding:.6rem;margin:.4rem 0 1rem;background:var(--line);word-break:break-all;font-size:.85rem;border-radius:6px}
+.pin{display:block;margin:1rem 0;padding:1rem;text-align:center;font:600 2rem Georgia,serif;letter-spacing:.25rem;border:2px dashed var(--ribbon);border-radius:6px}
+.err{color:var(--ribbon)}
+a{color:var(--pine)}
+h2{font:600 1.1rem Georgia,serif;margin:1.6rem 0 .2rem}
+button.alt{background:transparent;color:var(--pine);border:2px solid var(--pine)}
+li .alt{display:inline-block;width:auto;padding:.3rem .7rem;margin:.3rem 0 .3rem .5rem}
